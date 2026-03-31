@@ -120,9 +120,38 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
+/* Filter links in dark mode */
+.dark-theme .filters li a {
+    color: #999 !important;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.dark-theme .filters li a:hover {
+    border-color: rgba(255, 107, 107, 0.3) !important;
+}
+
+.dark-theme .filters li a.selected {
+    border-color: rgba(255, 107, 107, 0.5) !important;
+    color: #e0e0e0 !important;
+}
+
+/* Clear completed button in dark mode */
+.dark-theme .clear-completed {
+    color: #999 !important;
+    transition: color 0.3s ease;
+}
+
+.dark-theme .clear-completed:hover {
+    color: #ff6b6b !important;
+}
+
 /* Dark theme specific adjustments */
 .dark-theme .todoapp h1 {
     color: #ff6b6b !important;
+    transition: color 0.3s ease;
+}
+
+.light-theme .todoapp h1 {
     transition: color 0.3s ease;
 }
 
@@ -132,4 +161,26 @@ body {
 
 .dark-theme .toggle-all:checked + label:before {
     color: #ccc !important;
+}
+
+/* Checkbox styling in dark mode */
+.dark-theme .toggle {
+    opacity: 0.7;
+}
+
+.dark-theme .toggle:checked {
+    opacity: 0.5;
+}
+
+/* Smooth todo item transitions */
+.todo-list li {
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.dark-theme .todo-list li:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.light-theme .todo-list li:hover {
+    background: rgba(0, 0, 0, 0.01);
 }
